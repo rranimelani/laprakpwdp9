@@ -82,3 +82,19 @@ footer { text-align: center; color: #64748b; font-size: .85rem; padding: 24px; }
 @media (max-width: 700px) {
   th:nth-child(4), td:nth-child(4), th:nth-child(5), td:nth-child(5) { display: none; }
 }
+
+header { position: relative; }
+
+.userbar {
+  position: absolute; top: 14px; right: 16px;
+  display: flex; align-items: center; gap: 10px; font-size: .9rem;
+}
+.userbar form { display: inline; }
+
+.auth-link { text-align: center; margin-top: 18px; font-size: .9rem; color: #64748b; }
+.auth-link a { color: #3b82f6; font-weight: 600; text-decoration: none; }
+.auth-link a:hover { text-decoration: underline; }
+
+@media (max-width: 700px) {
+  .userbar { position: static; justify-content: center; margin-bottom: 10px; }
+}

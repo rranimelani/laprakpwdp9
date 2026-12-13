@@ -1,4 +1,6 @@
 <?php
+require_once 'auth.php';
+wajibLogin();
 require_once 'Database.php';
 require_once 'Buku.php';
 
@@ -22,7 +24,13 @@ $daftarPesan = [
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
+      <header>
+    <div class="userbar">
+      <span>👤 <?= htmlspecialchars($_SESSION['nama']) ?></span>
+      <form method="post" action="logout.php">
+        <button class="btn btn-merah btn-kecil" type="submit">Logout</button>
+      </form>
+    </div>
     <h1>📚 Perpustakaan Rani Melani</h1>
     <p>Kelola data buku: tambah, lihat, perbarui, dan hapus</p>
   </header>
